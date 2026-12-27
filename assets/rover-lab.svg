@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" role="img" aria-label="Animated illustrative rover moving across a circuit-board lab">
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#3B6572" stroke-opacity=".22" fill="none"/></pattern></defs>
+<rect width="1000" height="270" rx="16" fill="#101B25"/><rect x="1" y="1" width="998" height="268" rx="15" fill="url(#grid)" stroke="#344653"/>
+<g font-family="Arial,sans-serif"><text x="30" y="39" fill="#E4EEF2" font-weight="bold" font-size="22">The hardware lab</text><text x="30" y="63" fill="#95ACB8" font-size="13">A tiny rover, a feedback loop and a lot to learn.</text></g>
+<path d="M85 182H915M85 218H915" stroke="#406775" stroke-width="2"/><path d="M105 200H895" stroke="#85B9B6" stroke-opacity=".6" stroke-dasharray="11 14" stroke-width="3"/>
+<g fill="#253E4D" stroke="#4D7B88"><rect x="61" y="120" width="63" height="44" rx="5"/><rect x="872" y="120" width="64" height="44" rx="5"/><path d="M93 164v18M904 164v18" fill="none"/></g>
+<g font-family="Consolas,monospace" font-size="13" fill="#85BFB9"><text x="92" y="110" text-anchor="middle">START</text><text x="904" y="110" text-anchor="middle">BUILD</text></g>
+<g transform="translate(145 0)">
+<g transform="translate(0 0)"><rect x="0" y="135" width="145" height="68" rx="23" fill="#355A65" stroke="#8FC5C6" stroke-width="2"/><rect x="37" y="113" width="70" height="32" rx="8" fill="#203B47" stroke="#8FC5C6"/><rect x="50" y="120" width="45" height="13" rx="3" fill="#78CABA"/><circle cx="116" cy="160" r="6" fill="#F2CD7E"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle>
+<g stroke="#456575" fill="#0A141E" stroke-width="3"><circle cx="28" cy="202" r="20"/><circle cx="116" cy="202" r="20"/></g>
+<g stroke="#A1C0CB" stroke-width="3"><g><path d="M28 188v28m-14-14h28"/><animateTransform attributeName="transform" type="rotate" from="0 28 202" to="360 28 202" dur="2.4s" repeatCount="indefinite"/></g><g><path d="M116 188v28m-14-14h28"/><animateTransform attributeName="transform" type="rotate" from="0 116 202" to="360 116 202" dur="2.4s" repeatCount="indefinite"/></g></g>
+<path d="M72 113V92h20M92 92l6 6" fill="none" stroke="#9CDCDB" stroke-width="2"/><circle cx="99" cy="98" r="3" fill="#9CDCDB"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;565 0;565 0;0 0;0 0" keyTimes="0;.42;.5;.93;1" dur="13s" repeatCount="indefinite"/></g></g>
+<text x="30" y="251" font-family="Consolas,monospace" font-size="12" fill="#8199A7">ILLUSTRATIVE ANIMATION / NOT A TEST RESULT</text>
+<text x="970" y="251" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#82C7B8">LEARN • BUILD • DEBUG • REPEAT</text></svg>

@@ -1,24 +1,31 @@
-name: Generate 3D Contribution Graph
-
+name: Refresh public contribution artwork
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: '35 3 * * 1'
   workflow_dispatch:
-
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_activity.py
+      - .github/workflows/3d-contrib.yml
+permissions:
+  contents: write
+concurrency:
+  group: profile-calendar
+  cancel-in-progress: false
 jobs:
-  generate:
+  refresh:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 5
     steps:
-      - name: Generate 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit generated files
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Render public calendar
+        run: python3 scripts/generate_activity.py
+      - name: Commit updated artwork only
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add -A
-          git commit -m "Generate 3D contribution graph" || exit 0
+          git add assets/contribution-lab.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contribution artwork'
           git push

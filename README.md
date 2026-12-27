@@ -1,107 +1,146 @@
 <div align="center">
-  <img src="assets/embedded-banner.svg" alt="Shakeel Ahamed A — VIT Chennai, embedded systems, firmware and hardware" width="100%" />
-  <br/>
-  <a href="https://www.linkedin.com/in/shakeelahamedvit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-  <a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_repositories-172B36?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
-  <br/>
-  <a href="#about-me">About</a> · <a href="#engineering-projects">Projects</a> · <a href="#currently-learning">Learning</a> · <a href="#experience-and-achievements">Experience</a> · <a href="#github-activity">Activity</a>
+
+<img src="assets/embedded-banner.svg" alt="Shakeel Ahamed A, ECE at VIT Chennai" width="100%"/>
+
+<h3>ECE student. Curious about circuits, firmware and how things work.</h3>
+
+<a href="https://www.linkedin.com/in/shakeelahamedvit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-168E84?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-172B36?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
+
+[About](#about) · [Featured projects](#featured-projects) · [Toolbox](#my-engineering-toolbox) · [Activity](#life-on-github) · [Connect](#lets-connect)
+
 </div>
 
-## About me
+---
 
-I'm a second-year Electronics and Communication Engineering student at VIT Chennai (2025–2029). I enjoy working with microcontrollers, sensors and circuits, and I'm interested in what happens when software meets real hardware.
+## About
 
-- **Focus:** Embedded systems, firmware, analog electronics and robotics
-- **Currently:** Embedded Systems Intern at Emertxe (online, project-based)
-- **Learning:** Embedded C, microcontroller peripherals, circuit testing and VLSI
-- **Open to:** Embedded hardware R&D internships and undergraduate research collaborations
+### What I'm building towards
 
-## Engineering projects
+I'm Shakeel, a second-year Electronics and Communication Engineering student at VIT Chennai. I enjoy getting a circuit to work, writing the firmware that controls it and figuring out why the output doesn't always match what I'd expect.
+
+My main interests are embedded systems, analog electronics and robotics. I'm also exploring VLSI and digital design.
+
+- **Right now:** Embedded Systems Intern at Emertxe (online, project-based)
+- **Learning:** Embedded C, STM32 peripherals, circuit testing and digital design
+- **Open to:** Embedded hardware R&D internships and undergraduate research
+
+---
+
+## Featured projects
 
 <table>
-<tr><td width="50%" valign="top">
-<h3><a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">POLARIS · 4WD Rover</a></h3>
-<p><strong>HackNorth 2026 · Team prototype</strong></p>
-<p>Arduino Uno, MPU6050 and PID control for heading recovery when a motor receives a reduced drive command. The public repository contains early firmware and diagnostics; the hackathon prototype is still being improved.</p>
-<p><sub>Arduino · Embedded C++ · IMU · Control systems</sub></p>
-<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">Explore firmware →</a><br/><img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Rover---Autorepair?label=Last%20update&amp;color=168E84&amp;style=flat-square" alt="Latest POLARIS repository update"/>
-</td><td width="50%" valign="top">
-<h3><a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Smart Parking Barrier</a></h3>
-<p><strong>Firmware prototype · Physical verification pending</strong></p>
-<p>Arduino-based barrier controller with a state machine, sensor inputs, actuator feedback and software tests. The repository includes design notes and wiring.</p>
-<p><sub>Arduino · Embedded C++ · Sensors · State machines</sub></p>
-<a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Explore design and tests →</a><br/><img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Parking-Project?label=Last%20update&amp;color=168E84&amp;style=flat-square" alt="Latest parking repository update"/>
-</td></tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair"><img src="assets/polaris-cover.svg" width="100%" alt="Illustration of POLARIS rover"/></a>
+<h3>POLARIS — 4WD Rover</h3>
+<p>HackNorth 2026 team prototype exploring heading recovery under reduced drive to one motor. Arduino Uno, MPU6050 and PID feedback with a telemetry dashboard.</p>
+<p><strong>Status:</strong> Early firmware available; further testing in progress.</p>
+<p><code>Arduino</code> <code>IMU</code> <code>PID</code></p>
+<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">View firmware and design →</a><br/>
+<img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Rover---Autorepair?label=Updated&amp;color=168E84&amp;style=flat-square" alt="Latest POLARIS commit"/>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shakeel-Ahamed-A/Parking-Project"><img src="assets/parking-cover.svg" width="100%" alt="Illustration of smart parking controller"/></a>
+<h3>Smart Parking Barrier</h3>
+<p>Arduino-based barrier controller using a state machine, sensor inputs and actuator feedback. Includes firmware tests and wiring notes.</p>
+<p><strong>Status:</strong> Software validation documented; physical verification pending.</p>
+<p><code>Embedded C++</code> <code>Sensors</code> <code>FSM</code></p>
+<a href="https://github.com/shakeel-Ahamed-A/Parking-Project">View implementation and tests →</a><br/>
+<img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Parking-Project?label=Updated&amp;color=168E84&amp;style=flat-square" alt="Latest parking project commit"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/mosfet-cover.svg" width="100%" alt="Conceptual illustration of MOSFET circuit"/>
+<h3>MOSFET Reverse-Polarity Protection</h3>
+<p>Analog electronics lab project comparing protection topologies in LTspice, with an IRF540 circuit prototype and oscilloscope observations.</p>
+<p><strong>Status:</strong> Circuit documentation and measurement evidence being organized.</p>
+<p><code>MOSFET</code> <code>LTspice</code> <code>Analog</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/dice-cover.svg" width="100%" alt="Illustration of timer and counter dice circuit"/>
+<h3>Digital Dice</h3>
+<p>Digital logic coursework using a 555 timer, CD4017 counter and six LED outputs. A button-driven electronic dice without a microcontroller.</p>
+<p><strong>Status:</strong> Hardware photos and circuit notes being organized.</p>
+<p><code>555</code> <code>CD4017</code> <code>Digital logic</code></p>
+</td>
+</tr>
 </table>
 
-<details>
-<summary><strong>Hardware projects I'm documenting next</strong></summary>
+<sub>Project covers are original illustrations, not photographs or measured results.</sub>
 
-- **MOSFET reverse-polarity protection:** Circuit prototype and LTspice study.
-- **STM32 multi-sensor package monitor:** Motion, temperature and vibration sensing (in progress).
-- **Digital Dice:** 555 timer and CD4017 counter, six LED outputs.
-- **Medicine Reminder:** Arduino, RTC, LCD and buzzer.
-
-I'll add public documentation and test evidence as these projects are organized.
-
-</details>
-
-## Currently learning
-
-| Focus | What I'm exploring |
-| --- | --- |
-| Embedded C | Bit manipulation, registers, pointers and peripherals |
-| Microcontrollers | Arduino, STM32, I2C sensor integration and serial diagnostics |
-| Hardware | Circuit testing, reading datasheets and learning PCB design |
-| Analog and DSP | LTspice, MATLAB, sensor signals and filtering |
-| Digital design | Verilog HDL and VLSI fundamentals |
-
-<div align="center">
-<img src="https://img.shields.io/badge/Embedded_C-00599C?style=flat-square&logo=c&logoColor=white" alt="Embedded C"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
-<img src="https://img.shields.io/badge/LTspice-244C39?style=flat-square" alt="LTspice"/>
-<img src="https://img.shields.io/badge/MATLAB-BD4E19?style=flat-square" alt="MATLAB"/>
-<img src="https://img.shields.io/badge/Verilog-34495E?style=flat-square" alt="Verilog"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-</div>
+**Also in my hardware notebook:** STM32 multi-sensor package monitoring (in progress), Arduino medicine reminder (RTC, LCD and buzzer).
 
 <details>
-<summary><strong>Other projects — AI, data and interactive software</strong></summary>
+<summary><strong>Software, AI and data projects</strong></summary>
 
 - [THERMOS](https://github.com/ThePixelScript/Thermos) — Team climate-risk and urban heat analytics project.
-- [Candidate Evaluation](https://github.com/shakeel-Ahamed-A/Candidate-Evaluation) — Multi-agent interview evaluation project from PromptWars.
-- [Drift Sense](https://github.com/shakeel-Ahamed-A/Drift_Sense_Hackathon) — Data-driven sensing and drift-detection hackathon project.
-- [3D Techfest Website](https://github.com/shakeel-Ahamed-A/3D-Website) — Interactive web experience.
-- [Ideate Landing Page](https://github.com/shakeel-Ahamed-A/Ideate-Landing-Page)
-- [Passage Parallax](https://github.com/shakeel-Ahamed-A/Passage_Parallax)
-- [Business Sales Analysis](https://github.com/shakeel-Ahamed-A/Business-Sales-Analysis-MATLAB)
+- [Candidate Evaluation](https://github.com/shakeel-Ahamed-A/Candidate-Evaluation) — PromptWars multi-agent interview evaluation.
+- [Drift Sense](https://github.com/shakeel-Ahamed-A/Drift_Sense_Hackathon) — Data-driven sensing and drift detection.
+- [3D Techfest Website](https://github.com/shakeel-Ahamed-A/3D-Website) · [Ideate](https://github.com/shakeel-Ahamed-A/Ideate-Landing-Page) · [Passage](https://github.com/shakeel-Ahamed-A/Passage_Parallax) · [Business Sales Analysis](https://github.com/shakeel-Ahamed-A/Business-Sales-Analysis-MATLAB)
 
 </details>
 
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/shakeel-Ahamed-A#js-contribution-activity-description"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shakeel-Ahamed-A&amp;bg_color=0B1425&amp;color=BBD6E0&amp;line=56DFCF&amp;point=E4C56E&amp;area=true&amp;area_color=36A99B&amp;radius=12&amp;custom_title=GitHub%20Activity%20%2F%20Last%2031%20Days" alt="Rolling 31-day GitHub contribution activity" width="100%"/></a>
-  <br/>
-  <a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshakeel-Ahamed-A&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=168E84&amp;style=for-the-badge&amp;logo=github" alt="Public repository count"/></a>
-  <a href="https://github.com/shakeel-Ahamed-A?tab=followers"><img src="https://img.shields.io/github/followers/shakeel-Ahamed-A?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=168E84" alt="GitHub followers"/></a>
-  <br/>
-  <sub>Activity and counts refresh from public GitHub data. <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">Activity graph project</a>.</sub>
-</div>
+---
 
 ## Experience and achievements
 
 | Experience | Details |
 | --- | --- |
-| Emertxe Information Technologies | Embedded Systems Intern (Dec 2026–present), four-week online project-based internship |
+| Emertxe Information Technologies | Embedded Systems Intern (Dec 2026–present), four-week online project-based program |
 | HackNorth 2026 | Hardware track participant, POLARIS team prototype |
 | MIC CTF | Rank 43 out of approximately 200 |
 | Certifications | MATLAB Onramp, IBM SkillsBuild Data Fundamentals, Siemens Mobility job simulation (Forage) |
 
 ---
 
+## My engineering toolbox
+
 <div align="center">
-<strong>Always learning. Always building.</strong><br/>
-<a href="https://www.linkedin.com/in/shakeelahamedvit/">Connect on LinkedIn</a> · <a href="https://github.com/shakeel-Ahamed-A?tab=repositories">Explore my repositories</a>
+
+<table>
+<tr><td align="left"><b>Programming</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,python,java&amp;theme=dark" alt="C, C++, Python, Java" height="48"/></td></tr>
+<tr><td align="left"><b>Microcontrollers</b></td><td><img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino" height="48"/> <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=white" alt="STM32"/> <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="Embedded C"/></td></tr>
+<tr><td align="left"><b>Circuits &amp; signals</b></td><td><img src="https://skillicons.dev/icons?i=matlab&amp;theme=dark" alt="MATLAB" height="48"/> <img src="https://img.shields.io/badge/LTspice-244C39?style=for-the-badge" alt="LTspice"/> <img src="https://img.shields.io/badge/Oscilloscope-405768?style=for-the-badge" alt="Oscilloscope"/></td></tr>
+<tr><td align="left"><b>Digital design</b></td><td><img src="https://img.shields.io/badge/Verilog_HDL-34495E?style=for-the-badge" alt="Verilog HDL"/> <img src="https://img.shields.io/badge/VLSI_fundamentals-224C64?style=for-the-badge" alt="VLSI fundamentals"/></td></tr>
+<tr><td align="left"><b>Development tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=dark" alt="Git, GitHub, VS Code" height="48"/></td></tr>
+</table>
+
+</div>
+
+Currently practising bit manipulation, pointers, sensor interfacing, serial diagnostics, datasheet reading and PCB design fundamentals.
+
+---
+
+## Life on GitHub
+
+<div align="center">
+
+<img src="assets/contribution-lab.svg" alt="3D public GitHub contribution calendar" width="100%"/>
+
+<sub>The 3D calendar is generated from real public activity; the rolling chart below refreshes live.</sub>
+
+<a href="https://github.com/shakeel-Ahamed-A#js-contribution-activity-description"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shakeel-Ahamed-A&amp;bg_color=111B25&amp;color=BBD6E0&amp;line=75D5C0&amp;point=E4C56E&amp;area=true&amp;area_color=36A99B&amp;radius=12&amp;custom_title=GitHub%20Activity%20%2F%20Last%2031%20Days" alt="Rolling 31-day contribution activity" width="100%"/></a>
+
+<a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshakeel-Ahamed-A&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=168E84&amp;style=for-the-badge&amp;logo=github" alt="Public repository count"/></a>
+<a href="https://github.com/shakeel-Ahamed-A?tab=followers"><img src="https://img.shields.io/github/followers/shakeel-Ahamed-A?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=168E84" alt="GitHub followers"/></a>
+
+<sub>Live chart by the <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">GitHub Readme Activity Graph</a> project.</sub>
+
+</div>
+
+---
+
+## Let's connect
+
+I'm looking for opportunities to work on real embedded systems, sensors and analog hardware. If you're working in this area, I'd be glad to exchange ideas or hear feedback on my projects.
+
+<div align="center">
+
+<img src="assets/rover-lab.svg" width="100%" alt="Decorative animated hardware lab rover"/>
+
+<a href="https://www.linkedin.com/in/shakeelahamedvit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-168E84?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/Explore-my_repositories-172B36?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore projects"/></a>
+
 </div>

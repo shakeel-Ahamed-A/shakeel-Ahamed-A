@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" role="img" aria-label="POLARIS / 4WD rover illustration">
+    <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#55707D" fill="none" opacity=".16"/></pattern></defs>
+    <rect width="700" height="330" rx="15" fill="#101B27"/><rect x="1" y="1" width="698" height="328" rx="14" fill="url(#grid)" stroke="#344757"/>
+    <rect x="21" y="21" width="9" height="21" rx="3" fill="#75D5C0"/><text x="44" y="38" fill="#A9BEC8" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">ENGINEERING NOTEBOOK / PROJECT</text>
+    <g>
+<rect x="194" y="72" width="53" height="77" rx="13" fill="#1A2631" stroke="#617381" stroke-width="2"/><path d="M202 87h37m-37 12h37m-37 12h37m-37 12h37m-37 12h37" stroke="#344654" stroke-width="3"/><rect x="194" y="168" width="53" height="77" rx="13" fill="#1A2631" stroke="#617381" stroke-width="2"/><path d="M202 183h37m-37 12h37m-37 12h37m-37 12h37m-37 12h37" stroke="#344654" stroke-width="3"/><rect x="451" y="72" width="53" height="77" rx="13" fill="#1A2631" stroke="#617381" stroke-width="2"/><path d="M459 87h37m-37 12h37m-37 12h37m-37 12h37m-37 12h37" stroke="#344654" stroke-width="3"/><rect x="451" y="168" width="53" height="77" rx="13" fill="#1A2631" stroke="#617381" stroke-width="2"/><path d="M459 183h37m-37 12h37m-37 12h37m-37 12h37m-37 12h37" stroke="#344654" stroke-width="3"/><rect x="240" y="64" width="217" height="182" rx="30" fill="#2F454D" stroke="#709B99" stroke-width="3"/>
+<rect x="262" y="84" width="173" height="144" rx="17" fill="#182E37" stroke="#557B82"/>
+<rect x="278" y="98" width="96" height="70" rx="8" fill="#27695E" stroke="#85D4C7"/><rect x="306" y="117" width="39" height="33" rx="4" fill="#0F1C24"/><text x="326" y="160" font-size="12" font-family="Arial" fill="#C3F0E7" text-anchor="middle">MCU</text>
+<rect x="387" y="119" width="33" height="50" rx="6" fill="#2D566B" stroke="#88B8D1"/><text x="403" y="183" font-family="Arial" fill="#B9D1DD" font-size="11" text-anchor="middle">IMU</text>
+<path d="M277 190H419M278 190V205H420M326 168V190M402 169V205" fill="none" stroke="#75D5C0" stroke-width="2" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1.6s" repeatCount="indefinite"/></path>
+<path d="M348 64V50M348 50l-8 11m8-11 8 11" fill="none" stroke="#82DCC8" stroke-width="2"/>
+<path d="M100 190V110H176M524 112H599V190" stroke="#5D7985" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<text x="100" y="207" fill="#94ADB9" font-size="12" font-family="Arial">Sensor feedback</text><text x="598" y="207" text-anchor="end" fill="#94ADB9" font-size="12" font-family="Arial">Motor commands</text></g>
+    <rect x="0" y="261" width="700" height="69" rx="13" fill="#0C151E"/><text x="25" y="290" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#EDF5F7">POLARIS / 4WD rover</text>
+    <text x="25" y="313" font-family="Arial,sans-serif" font-size="14" fill="#75D5C0">Arduino • IMU • PID control</text>
+    <text x="675" y="313" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#718591">ILLUSTRATION</text>
+    </svg>
