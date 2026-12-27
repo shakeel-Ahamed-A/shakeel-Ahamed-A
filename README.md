@@ -35,7 +35,7 @@ My main interests are embedded systems, analog electronics and robotics. I'm als
 <a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair"><img src="assets/polaris-cover.svg" width="100%" alt="Illustration of POLARIS rover"/></a>
 <h3>POLARIS — 4WD Rover</h3>
 <p>HackNorth 2026 team prototype exploring heading recovery under reduced drive to one motor. Arduino Uno, MPU6050 and PID feedback with a telemetry dashboard.</p>
-<p><strong>Status:</strong> Early firmware available; further testing in progress.</p>
+<p><strong>Status:</strong> Current firmware and USB dashboard published; repeatable hardware testing remains in progress.</p>
 <p><code>Arduino</code> <code>IMU</code> <code>PID</code></p>
 <a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">View firmware and design →</a><br/>
 <img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Rover---Autorepair?label=Updated&amp;color=168E84&amp;style=flat-square" alt="Latest POLARIS commit"/>
