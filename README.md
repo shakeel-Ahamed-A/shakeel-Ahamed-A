@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/shakeelahamedvit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
   <a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_repositories-172B36?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
   <br/>
-  <a href="#about-me">About</a> · <a href="#engineering-projects">Projects</a> · <a href="#currently-learning">Learning</a> · <a href="#experience-and-achievements">Experience</a>
+  <a href="#about-me">About</a> · <a href="#engineering-projects">Projects</a> · <a href="#currently-learning">Learning</a> · <a href="#experience-and-achievements">Experience</a> · <a href="#github-activity">Activity</a>
 </div>
 
 ## About me
@@ -24,13 +24,13 @@ I'm a second-year Electronics and Communication Engineering student at VIT Chenn
 <p><strong>HackNorth 2026 · Team prototype</strong></p>
 <p>Arduino Uno, MPU6050 and PID control for heading recovery when a motor receives a reduced drive command. The public repository contains early firmware and diagnostics; the hackathon prototype is still being improved.</p>
 <p><sub>Arduino · Embedded C++ · IMU · Control systems</sub></p>
-<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">Explore firmware →</a>
+<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">Explore firmware →</a><br/><img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Rover---Autorepair?label=Last%20update&amp;color=168E84&amp;style=flat-square" alt="Latest POLARIS repository update"/>
 </td><td width="50%" valign="top">
 <h3><a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Smart Parking Barrier</a></h3>
 <p><strong>Firmware prototype · Physical verification pending</strong></p>
 <p>Arduino-based barrier controller with a state machine, sensor inputs, actuator feedback and software tests. The repository includes design notes and wiring.</p>
 <p><sub>Arduino · Embedded C++ · Sensors · State machines</sub></p>
-<a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Explore design and tests →</a>
+<a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Explore design and tests →</a><br/><img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/Parking-Project?label=Last%20update&amp;color=168E84&amp;style=flat-square" alt="Latest parking repository update"/>
 </td></tr>
 </table>
 
@@ -78,6 +78,17 @@ I'll add public documentation and test evidence as these projects are organized.
 - [Business Sales Analysis](https://github.com/shakeel-Ahamed-A/Business-Sales-Analysis-MATLAB)
 
 </details>
+
+## GitHub activity
+
+<div align="center">
+  <a href="https://github.com/shakeel-Ahamed-A#js-contribution-activity-description"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shakeel-Ahamed-A&amp;bg_color=0B1425&amp;color=BBD6E0&amp;line=56DFCF&amp;point=E4C56E&amp;area=true&amp;area_color=36A99B&amp;radius=12&amp;custom_title=GitHub%20Activity%20%2F%20Last%2031%20Days" alt="Rolling 31-day GitHub contribution activity" width="100%"/></a>
+  <br/>
+  <a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshakeel-Ahamed-A&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=168E84&amp;style=for-the-badge&amp;logo=github" alt="Public repository count"/></a>
+  <a href="https://github.com/shakeel-Ahamed-A?tab=followers"><img src="https://img.shields.io/github/followers/shakeel-Ahamed-A?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=168E84" alt="GitHub followers"/></a>
+  <br/>
+  <sub>Activity and counts refresh from public GitHub data. <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">Activity graph project</a>.</sub>
+</div>
 
 ## Experience and achievements
 
