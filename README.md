@@ -90,6 +90,7 @@ My main interests are embedded systems, analog electronics and robotics. I'm als
 December 2026–Present | Online, project-based internship
 
 Currently learning embedded systems through a four-week program and working on an STM32-based patient monitoring project.
+
 ---
 
 ## My engineering toolbox
