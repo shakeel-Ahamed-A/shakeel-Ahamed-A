@@ -1,101 +1,96 @@
 <div align="center">
-
-# Shakeel Ahamed A
-
-### Electronics and Communication Engineering
-
-**ECE | AI/ML | Data Science | DSP | Embedded Systems**
-
-<a href="https://github.com/shakeel-Ahamed-A">
-  <img src="https://img.shields.io/badge/GitHub-shakeel--Ahamed--A-181717?style=for-the-badge&logo=github" alt="GitHub profile">
-</a>
-<a href="https://github.com/shakeel-Ahamed-A?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-Projects-2ea44f?style=for-the-badge&logo=github" alt="Explore projects">
-</a>
-
+  <img src="assets/embedded-banner.svg" alt="Shakeel Ahamed A — VIT Chennai, embedded systems, firmware and hardware" width="100%" />
+  <br/>
+  <a href="https://www.linkedin.com/in/shakeelahamedvit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_repositories-172B36?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
+  <br/>
+  <a href="#about-me">About</a> · <a href="#engineering-projects">Projects</a> · <a href="#currently-learning">Learning</a> · <a href="#experience-and-achievements">Experience</a>
 </div>
 
-## About
+## About me
 
-I am an Electronics and Communication Engineering student building practical systems at the intersection of **intelligent software, signal processing, embedded hardware, and data-driven engineering**.
+I'm a second-year Electronics and Communication Engineering student at VIT Chennai (2025–2029). I enjoy working with microcontrollers, sensors and circuits, and I'm interested in what happens when software meets real hardware.
 
-I enjoy turning ideas into useful prototypes, from AI evaluation tools and predictive-maintenance systems to immersive web experiences and embedded automation projects.
+- **Focus:** Embedded systems, firmware, analog electronics and robotics
+- **Currently:** Embedded Systems Intern at Emertxe (online, project-based)
+- **Learning:** Embedded C, microcontroller peripherals, circuit testing and VLSI
+- **Open to:** Embedded hardware R&D internships and undergraduate research collaborations
 
-## Featured projects
-
-### Electronics, embedded systems, and engineering
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Smart Parking Barrier</a></h3>
-      <p>Embedded automation prototype for smart parking access and barrier control.</p>
-      <p><sub>C++ | Embedded systems | Automation</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/Matlab-Edge-to-Cloud-Predictive-Maintanence">Predictive Maintenance</a></h3>
-      <p>Edge-to-cloud rotating-machine monitoring concept combining MATLAB, embedded hardware, IoT, and ML.</p>
-      <p><sub>MATLAB | IoT | Embedded systems | Machine learning</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/Business-Sales-Analysis-MATLAB">Business Sales Analysis</a></h3>
-      <p>MATLAB project for exploring business sales data, trends, and visual analysis.</p>
-      <p><sub>MATLAB | Data analysis | Visualization</sub></p>
-    </td>
-  </tr>
-</table>
-
-### AI, data, and interactive software
+## Engineering projects
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/Candidate-Evaluation">Candidate Evaluation</a></h3>
-      <p>Multi-agent interview and resume evaluation system with evidence-based debate and confidence scoring.</p>
-      <p><sub>Python | AI agents | Evaluation systems</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/3D-Website">3D Techfest Website</a></h3>
-      <p>Immersive 3D event website with Three.js scenes, GSAP motion, scroll exploration, and responsive layouts.</p>
-      <p><sub>JavaScript | Three.js | GSAP</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/shakeel-Ahamed-A/Ideate-Landing-Page">Ideate Landing Page</a></h3>
-      <p>Cinematic landing-page concept with radar-inspired visuals, signal animations, and editorial UI.</p>
-      <p><sub>React | TypeScript | Vite | UI engineering</sub></p>
-    </td>
-  </tr>
+<tr><td width="50%" valign="top">
+<h3><a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">POLARIS · 4WD Rover</a></h3>
+<p><strong>HackNorth 2026 · Team prototype</strong></p>
+<p>Arduino Uno, MPU6050 and PID control for heading recovery when a motor receives a reduced drive command. The public repository contains early firmware and diagnostics; the hackathon prototype is still being improved.</p>
+<p><sub>Arduino · Embedded C++ · IMU · Control systems</sub></p>
+<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair">Explore firmware →</a>
+</td><td width="50%" valign="top">
+<h3><a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Smart Parking Barrier</a></h3>
+<p><strong>Firmware prototype · Physical verification pending</strong></p>
+<p>Arduino-based barrier controller with a state machine, sensor inputs, actuator feedback and software tests. The repository includes design notes and wiring.</p>
+<p><sub>Arduino · Embedded C++ · Sensors · State machines</sub></p>
+<a href="https://github.com/shakeel-Ahamed-A/Parking-Project">Explore design and tests →</a>
+</td></tr>
 </table>
 
 <details>
-<summary><strong>More projects</strong></summary>
+<summary><strong>Hardware projects I'm documenting next</strong></summary>
 
-- [Passage Parallax](https://github.com/shakeel-Ahamed-A/Passage_Parallax) - Seven-scene parallax scrolling experience.
+- **MOSFET reverse-polarity protection:** Circuit prototype and LTspice study.
+- **STM32 multi-sensor package monitor:** Motion, temperature and vibration sensing (in progress).
+- **Digital Dice:** 555 timer and CD4017 counter, six LED outputs.
+- **Medicine Reminder:** Arduino, RTC, LCD and buzzer.
+
+I'll add public documentation and test evidence as these projects are organized.
 
 </details>
 
-## Toolkit
+## Currently learning
 
-`Python` `C++` `JavaScript` `TypeScript` `MATLAB` `React` `Vite` `Three.js` `GSAP` `IoT` `Machine Learning` `Signal Processing`
-
-## What I am exploring
-
-- Intelligent systems for real-world engineering problems
-- Multi-agent workflows and practical AI evaluation
-- Digital signal processing and predictive maintenance
-- Embedded systems, IoT telemetry, and edge-to-cloud architectures
-- Interactive interfaces that make technical work easier to understand
-
-## Collaboration
-
-I am open to collaborating on thoughtful projects in **AI/ML, embedded systems, DSP, data science, and interactive engineering tools**.
+| Focus | What I'm exploring |
+| --- | --- |
+| Embedded C | Bit manipulation, registers, pointers and peripherals |
+| Microcontrollers | Arduino, STM32, I2C sensor integration and serial diagnostics |
+| Hardware | Circuit testing, reading datasheets and learning PCB design |
+| Analog and DSP | LTspice, MATLAB, sensor signals and filtering |
+| Digital design | Verilog HDL and VLSI fundamentals |
 
 <div align="center">
+<img src="https://img.shields.io/badge/Embedded_C-00599C?style=flat-square&logo=c&logoColor=white" alt="Embedded C"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
+<img src="https://img.shields.io/badge/LTspice-244C39?style=flat-square" alt="LTspice"/>
+<img src="https://img.shields.io/badge/MATLAB-BD4E19?style=flat-square" alt="MATLAB"/>
+<img src="https://img.shields.io/badge/Verilog-34495E?style=flat-square" alt="Verilog"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+</div>
 
-<a href="https://github.com/shakeel-Ahamed-A?tab=repositories">Browse all repositories</a>
-·
-<a href="https://github.com/shakeel-Ahamed-A">Connect on GitHub</a>
+<details>
+<summary><strong>Other projects — AI, data and interactive software</strong></summary>
 
+- [THERMOS](https://github.com/ThePixelScript/Thermos) — Team climate-risk and urban heat analytics project.
+- [Candidate Evaluation](https://github.com/shakeel-Ahamed-A/Candidate-Evaluation) — Multi-agent interview evaluation project from PromptWars.
+- [Drift Sense](https://github.com/shakeel-Ahamed-A/Drift_Sense_Hackathon) — Data-driven sensing and drift-detection hackathon project.
+- [3D Techfest Website](https://github.com/shakeel-Ahamed-A/3D-Website) — Interactive web experience.
+- [Ideate Landing Page](https://github.com/shakeel-Ahamed-A/Ideate-Landing-Page)
+- [Passage Parallax](https://github.com/shakeel-Ahamed-A/Passage_Parallax)
+- [Business Sales Analysis](https://github.com/shakeel-Ahamed-A/Business-Sales-Analysis-MATLAB)
+
+</details>
+
+## Experience and achievements
+
+| Experience | Details |
+| --- | --- |
+| Emertxe Information Technologies | Embedded Systems Intern (Dec 2026–present), four-week online project-based internship |
+| HackNorth 2026 | Hardware track participant, POLARIS team prototype |
+| MIC CTF | Rank 43 out of approximately 200 |
+| Certifications | MATLAB Onramp, IBM SkillsBuild Data Fundamentals, Siemens Mobility job simulation (Forage) |
+
+---
+
+<div align="center">
+<strong>Always learning. Always building.</strong><br/>
+<a href="https://www.linkedin.com/in/shakeelahamedvit/">Connect on LinkedIn</a> · <a href="https://github.com/shakeel-Ahamed-A?tab=repositories">Explore my repositories</a>
 </div>
