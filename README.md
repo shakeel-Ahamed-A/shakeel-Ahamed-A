@@ -123,7 +123,7 @@ Currently practising bit manipulation, pointers, sensor interfacing, serial diag
 
 <a href="https://github.com/shakeel-Ahamed-A#js-contribution-activity-description"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shakeel-Ahamed-A&amp;bg_color=111B25&amp;color=BBD6E0&amp;line=75D5C0&amp;point=E4C56E&amp;area=true&amp;area_color=36A99B&amp;radius=12&amp;custom_title=GitHub%20Activity%20%2F%20Last%2031%20Days" alt="Rolling 31-day contribution activity" width="100%"/></a>
 
-<a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshakeel-Ahamed-A&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=168E84&amp;style=for-the-badge&amp;logo=github" alt="Public repository count"/></a>
+<a href="https://github.com/shakeel-Ahamed-A?tab=repositories"><img src="https://img.shields.io/github/last-commit/shakeel-Ahamed-A/shakeel-Ahamed-A?label=Portfolio%20updated&amp;style=for-the-badge&amp;color=168E84&amp;logo=github" alt="Last portfolio update"/></a>
 <a href="https://github.com/shakeel-Ahamed-A?tab=followers"><img src="https://img.shields.io/github/followers/shakeel-Ahamed-A?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=168E84" alt="GitHub followers"/></a>
 
 <sub>Live chart by the <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">GitHub Readme Activity Graph</a> project.</sub>
