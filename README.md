@@ -32,7 +32,7 @@ My main interests are embedded systems, analog electronics and robotics. I'm als
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair"><img src="assets/polaris-cover.svg" width="100%" alt="Illustration of POLARIS rover"/></a>
+<a href="https://github.com/shakeel-Ahamed-A/Rover---Autorepair"><img src="https://raw.githubusercontent.com/shakeel-Ahamed-A/Rover---Autorepair/c68961156750ca5b8f58d418a3ad947fefde2f08/assets/rover-hacknorth.jpg" width="47%" alt="Actual POLARIS rover at HackNorth"/> <img src="https://raw.githubusercontent.com/shakeel-Ahamed-A/Rover---Autorepair/c68961156750ca5b8f58d418a3ad947fefde2f08/assets/rover-top-view.jpg" width="47%" alt="Actual POLARIS overhead hardware view"/></a>
 <h3>POLARIS — 4WD Rover</h3>
 <p>HackNorth 2026 team prototype exploring heading recovery under reduced drive to one motor. Arduino Uno, MPU6050 and PID feedback with a telemetry dashboard.</p>
 <p><strong>Status:</strong> Current firmware and USB dashboard published; repeatable hardware testing remains in progress.</p>
@@ -68,7 +68,7 @@ My main interests are embedded systems, analog electronics and robotics. I'm als
 </tr>
 </table>
 
-<sub>Project covers are original illustrations, not photographs or measured results.</sub>
+<sub>POLARIS uses actual prototype photographs. Other project covers are illustrations, not measured results.</sub>
 
 **Also in my hardware notebook:** STM32 multi-sensor package monitoring (in progress), Arduino medicine reminder (RTC, LCD and buzzer).
 
