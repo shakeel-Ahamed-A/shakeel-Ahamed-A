@@ -84,15 +84,12 @@ My main interests are embedded systems, analog electronics and robotics. I'm als
 
 ---
 
-## Experience and achievements
+## Experience
 
-| Experience | Details |
-| --- | --- |
-| Emertxe Information Technologies | Embedded Systems Intern (Dec 2026–present), four-week online project-based program |
-| HackNorth 2026 | Hardware track participant, POLARIS team prototype |
-| MIC CTF | Rank 43 out of approximately 200 |
-| Certifications | MATLAB Onramp, IBM SkillsBuild Data Fundamentals, Siemens Mobility job simulation (Forage) |
+**Embedded Systems Intern · Emertxe Information Technologies**<br/>
+December 2026–Present | Online, project-based internship
 
+Currently learning embedded systems through a four-week program and working on an STM32-based patient monitoring project.
 ---
 
 ## My engineering toolbox
